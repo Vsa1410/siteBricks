@@ -61,7 +61,7 @@ export default function Carrossel() {
               alt={image.alt}
               style={{
                 width: "auto",
-                height: window.innerWidth <= 768 ? '250px' : '400px',
+                height: window.innerWidth <= 768 ? '200px' : '400px',
                 marginRight: "20px",
                 cursor: "pointer",
                 paddingBottom: "0",

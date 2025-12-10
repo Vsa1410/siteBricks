@@ -9,6 +9,8 @@ import diferencial2 from "../../assets/onibus-escolar.png";
 import diferencial3 from "../../assets/refeicao.png";
 import diferencial4 from "../../assets/eua.png";
 import Footer from "../Footer";
+import { Link } from "react-router";
+
 
 export default function Body() {
      
@@ -29,15 +31,16 @@ export default function Body() {
                     Seu filho aprende com propósito
                 </p>
                 <p className="pr-5 pt-4 text-justify pl-10 w-full lg:w-1/2" >
-                    Na nossa escola bilíngue, unimos rotina, afeto e metodologia ativa para desenvolver o raciocínio lógico, a autonomia e a fluência em dois idiomas desde cedo. Com base em princípios do ensino positivista, oferecemos um ambiente seguro, estruturado e estimulante, onde cada descoberta é valorizada. Aqui, aprender é natural — em português e inglês!
+                    A Bricks é uma escola bilíngue e humanizada que acolhe, inspira e valoriza a criança como protagonista. Criamos experiências e projetos que exploram a criatividade, a autonomia e o desenvolvimento integral. Em um ambiente afetivo e bilíngue, seu filho aprende com propósito de forma leve e natural.
                 </p>
                 <div flex className="flex flex-col lg:flex-row justify-center items-center w-full">
-
-                        <button className="bg-red-900 text-white lg:w-m font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300  lg:w-xl " onClick={() => {
-                            window.open("https://wa.me/5532988978184?text=Olá%2C%20gostaria%20de%20agendar%20uma%20visita!", "_blank");
-                            }}>
+                        
+                        <Link
+                            to="/sobre"
+                            className="bg-red-900 text-white font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300 lg:w-xl inline-block text-center"
+                            >
                             Saiba mais
-                        </button>
+                            </Link>
                         <button className="bg-amber-400 text-blue-950 lg:w-m font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300  lg:w-xl " onClick={() => {
                             window.open("https://wa.me/5532988978184?text=Olá%2C%20gostaria%20de%20agendar%20uma%20visita!", "_blank");
                             }}>
@@ -130,7 +133,7 @@ export default function Body() {
                           <div className="w-10/12">
                             <p className="text-center font-semibold mt-2 bg-blue-950 text-amber-400  w-full p-2 ">Horário Integral</p>
                           </div>
-                          <p className="w-3/4 p-5">Funcionamos em horário integral das 7h às 19h. Mais flexibilidade para rotinas diversas</p>
+                          <p className="w-3/4 p-5">Funcionamos em horário integral das 7h às 19h. Mais flexibilidade para rotinas diversas!</p>
                     </div>
 
                     <div className="lg:w-1/4 w-full flex flex-col items-center justify-center lg:justify-start h-80  lg:ml-5">
@@ -138,7 +141,7 @@ export default function Body() {
                           <div className="w-10/12">
                             <p className="text-center font-semibold mt-2 bg-red-800 text-white  w-full p-2 ">Transporte</p>
                           </div>
-                          <p className="w-3/4 p-5">Conte com o nosso transporte próprio para buscar e levar os alunos com segurança e comodidade</p>
+                          <p className="w-3/4 p-5">Conte com o nosso transporte próprio para buscar e levar seu bem mais precioso com segurança e comodidade</p>
                     </div>
 
                     <div className="lg:w-1/4 w-full flex flex-col items-center justify-center lg:justify-start h-80  lg:ml-5">
@@ -154,7 +157,7 @@ export default function Body() {
                           <div className="w-10/12">
                             <p className="text-center font-semibold mt-2 bg-blue-950 text-white  w-full p-2 ">Educação Bilíngue</p>
                           </div>
-                          <p className="w-3/4 p-5">Aprendizado moderno, para um mundo mais conectado e globalizado.</p>
+                          <p className="w-3/4 p-5">Educação bilíngue de qualidade, formando crianças para um futuro global e cheio de possibilidades.</p>
                     </div>
                     
                 </div>

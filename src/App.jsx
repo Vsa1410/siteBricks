@@ -7,6 +7,7 @@ import Home from './screens/home'
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import PreMatricula from './screens/matricula'
+import Sobre from './screens/Sobre'
 
 function App() {
   
@@ -18,6 +19,10 @@ function App() {
     {
       path: "/pre-matricula",
       element: <PreMatricula/>
+    },
+    {
+      path: "/sobre",
+      element: <Sobre/>
     }
   ])
 
