@@ -10,13 +10,16 @@ import diferencial3 from "../../assets/refeicao.png";
 import diferencial4 from "../../assets/eua.png";
 import Footer from "../Footer";
 import { Link } from "react-router";
+import { useNavigate } from "react-router-dom";
+
+
 
 
 export default function Body() {
      
     const [events, setEvents] = useState([]);
     const [blogs, setBlogs] = useState([]);
-
+    const navigate = useNavigate();
     
       
 
@@ -35,12 +38,15 @@ export default function Body() {
                 </p>
                 <div flex className="flex flex-col lg:flex-row justify-center items-center w-full">
                         
-                        <Link
-                            to="/sobre"
-                            className="bg-red-900 text-white font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300 lg:w-xl inline-block text-center"
+                         <button
+                            className="bg-red-900 text-white font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300 lg:w-xl"
+                            onClick={() => {
+                                navigate("/sobre");
+                                window.scrollTo(0, 0);
+                            }}
                             >
                             Saiba mais
-                            </Link>
+                            </button>
                         <button className="bg-amber-400 text-blue-950 lg:w-m font-bold rounded-lg m-4 px-15 py-2 mt-4 mb-2 hover:cursor-pointer hover:bg-amber-500 transition duration-300  lg:w-xl " onClick={() => {
                             window.open("https://wa.me/5532988978184?text=Olá%2C%20gostaria%20de%20agendar%20uma%20visita!", "_blank");
                             }}>
